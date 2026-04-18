@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="keyword" content="inicio,catalogo,tenis-hombre,tenis-mujer,marca,precios,contacto">
+    <meta name="description" content="es para una tienda de tenis">
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <title>Tenis el diamante</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./img/icono.png.png" type="imagen/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header class="barra">
+        <div class="nav">
+            <img src="./img/shopping-cart_18293803.png" id="carrito" alt="imagen de un carrito de compra" srcset="">
+            <span class="carrito-count">0</span>
+        </div>
+        <div class="titulo">
+            <h1>TENIS DIAMANTE STORE</h1>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list"
+            viewBox="0 0 16 16">
+            <path fill-rule="evenodd"
+                d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+        </svg>
+    </header>
+    <div class="nav">
+    </div>
+    </header>
+    <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="hombre.html">Tenis-hombre</a></li>
+        <li><a href="mujer.html">Tenis-mujer</a></li>
+        <li><a href="mujer.html">Ofertas</a></li>
+        <li class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                Marcas disponibles
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#">Adidas</a></li>
+                <li><a class="dropdown-item" href="#">Nike</a></li>
+                <li><a class="dropdown-item" href="#">Louis Vuitton</a></li>
+                <li><a class="dropdown-item" href="#">Dolce & Gabbana</a></li>
+                <li><a class="dropdown-item" href="#">Lacoste</a></li>
+                <li><a class="dropdown-item" href="#">New Balance</a></li>
+                <li><a class="dropdown-item" href="#">Amiri</a></li>
+                <li><a class="dropdown-item" href="#">Balenciaga</a></li>
+                <li><a class="dropdown-item" href="#">Puma</a></li>
+                <li>
+                    <hr class="dropdown-divider">
+                </li>
+            </ul>
+        </li>
+    </ul>
+</body>
+
+</html>
+<div id="carouselExampleFade" class="carousel slide carousel-fade" onclick="nextSlide()">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="./img/garantizamos.png" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="./img/metodo_de_pago2.png" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="./img/vision-mision.png" class="d-block w-100" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Prev</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+<p>Los más vendidos</p>
+<!--acaba el carrousel-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<section>
+
+    <div class="container"></div>
+    <div class="row h-100">
+        <div class="col-6 col-md-3 mb-5">
+            <div class="card" style="width: 20rem; height:27rem;">
+                <img src="./img/new_balance.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">New Balance - $230.000</h5>
+                    <button class="btn btn-primary agregar">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3 mb-5">
+            <div class="card" style="width: 20rem; height:27rem;">
+                <img src="./img/nike.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Nike - $180.000</h5>
+                    <button class="btn btn-primary agregar">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3 mb-5">
+            <div class="card" style="width: 20rem; height:27rem;">
+                <img src="./img/louis_2.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Louis vuitton - $300.000</h5>
+                    <button class="btn btn-primary agregar">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3 mb-5">
+            <div class="card" style="width: 20rem; height:27rem;">
+                <img src="./img/addidas_3.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Addidas - $200.000</h5>
+                    <h5>
+                        <button class="btn btn-primary agregar">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+</section>
+<div id="carrito-panel" class="carrito-panel">
+    <div class="carrito-header">
+        <h3>🛒 Tu carrito</h3>
+        <span id="cerrar-carrito">✖</span>
+    </div>
+    <div id="lista-carrito"></div>
+    <div class="total-box">
+        <span>Total a pagar</span>
+        <button id="total-pagar">$0</button>
+    </div>
+</div>
+    <div id="alerta" class="alerta">Producto agregado</div>
+  <nav class="contacto">
+  <span>   Telefono: +57 3105960083</span>
+  <span>   Correo electronico: Storetenis@diamante.com   </span>
+  <span>   Ubicacion: Medellín-Antioquia</span>
+  <span>   Instagram: Tenis el diamante </span>
+  <span>   Facebook: Tenis el diamante</span>
+</nav>
+<div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</div>
+<script src="./index.js"></script>
+</html>

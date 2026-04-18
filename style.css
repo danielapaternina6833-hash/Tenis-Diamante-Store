@@ -1,0 +1,286 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* Cambia 'tu-imagen.jpg' por el nombre real de tu foto */
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('tu-imagen.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+.barra {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 9vh;
+    background-color:#7d0000;
+    padding: 20px;
+    color: rgb(251, 249, 249);
+    position: sticky;
+    top:0;
+    z-index: 100;
+    background: linear-gradient(#7d0000,rgb(54, 49, 49));
+}
+#carrito{
+    width: 30px;
+    height: 30px;
+}
+.carrito-count{
+    position:absolute;
+    left:34px;
+    top:2px;
+    cursor: pointer;
+}
+.carousel {
+    width: 600px;
+    height:700px; 
+    margin:auto;
+    margin-top:5px;
+}
+.carousel img {
+  width: 550px;
+  height: 600px;
+  object-fit:fill; /* llena pero recorta */
+  margin-top: 20px;
+}
+.carousel-control-prev-icon {
+    background-color: #be0707;
+}
+.carousel-control-next-icon {
+    background-color:#be0707;
+}
+.menu{
+    display:flex;
+    list-style: none;
+    gap: 20px;
+}
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(119, 115, 115);
+    color: rgb(51, 50, 50);
+    padding: 10px;
+}
+.titulo h1{
+    text-align: center;
+    font-size: 1.5rem;
+}
+.menu{
+    height: 9vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#949194;
+    color: rgb(232, 192, 192);
+    transform: all 0.3s ease;
+
+}
+/*.links-menu a:hover{
+    color: rgb(205, 30, 30);   
+    text-shadow: 4px 4px 10px black;
+    transform: scale(1.05);
+}
+.menu li{
+    color: rgb(205, 30, 30);   
+    /*text-shadow: 4px 4px 10px rgb(255, 0, 0);
+    transform: scale(1.05);
+    font-size: 26px;
+}*/
+.menu a{
+    text-decoration: none;
+    color: white;
+    background: #111; /* fondo oscuro */
+    padding: 7px 20px;
+    border-radius:10px;
+    margin: 5px;
+    display: inline-block;
+    transition: 0.3s;
+    margin-top: 7px;
+}
+/* hover (cuando pasas el mouse) */
+.menu a:hover {
+    background: rgb(207, 16, 16);  /*rojo */
+    color: rgb(5, 0, 0);
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+/*body {
+    background: red;
+}*/
+p{
+    color:rgb(1, 14, 1);
+    width: 100%;
+    text-align: center;
+    height:80px;
+    font-size: 30px;
+    padding-top:5px;
+}
+.contenedor-cards{
+    margin-top: 30px;
+}
+.card{
+    /*width: 2px;
+    height: 2px;*/
+    margin:auto;
+    margin-top: 5px;
+}  
+.card-body{
+    text-align: center;
+}
+.card-tittle{
+    width: 10px;
+    height: 10px;
+}
+.card img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin:auto;
+}
+.total-box {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 10px;
+  border-radius: 10px;
+  color: rgb(255, 253, 253);
+}
+
+.total-box span {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+#total-pagar {
+  background: linear-gradient(45deg, red, black);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#total-pagar:hover {
+  transform: scale(1.05);
+  box-shadow:0 0 10px red;
+}
+.carrito-panel {
+  position: fixed;
+  top: 60px;
+  right: -300px; /* oculto */
+  width: 300px;
+  height: auto;
+  max-height: 400px;
+  overflow-y: auto;
+  background: white;
+  box-shadow: -5px 0 10px rgba(0,0,0,0.3);
+  padding: 15px;
+  transition: 0.3s;
+  z-index: 200;
+  border-radius: 10px 0 0 10px;
+  /*cursor: pointer;*/
+}
+
+.carrito-panel.activo {
+  right: 0; /* se muestra */
+}
+.carrito-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#cerrar-carrito {
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: bold;
+  color: rgb(15, 2, 2);
+  transition: 0.3s;
+}
+
+#cerrar-carrito:hover {
+  transform: scale(1.2);
+  color: rgb(15, 2, 2);
+}
+.card {
+  width: 270px;
+  border: 3px solid #0e0e0e;
+  padding: 10px;
+  text-align: center;
+  /*border-radius: 10px;*/
+}
+.dropdown-item {
+  padding: 4px 6px;
+  font-size: 10px;
+}
+.dropdown-toggle {
+  background-color: black !important;
+  color: white !important;
+}
+
+.dropdown-toggle:hover {
+  background-color: #222 !important;
+}
+.dropdown-menu li {
+  padding:0px;
+}
+.contacto {
+  display: flex;
+  flex-direction: column; /* 👈 esto es la clave */
+  align-items: flex-start;  /* los manda a la derecha */
+  gap: 10px;
+  color:white;
+  padding:10px 20px;
+  background-color: rgb(33, 51, 103);
+}
+.alerta {
+  position: fixed;
+  top:50px;
+  left: 20px;
+  background: #000;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: 0.4s;
+  z-index: 9999;
+}
+
+.alerta.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#lista-carrito p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  height: auto;
+  padding: 5px 0;
+  margin: 0;
+  border-bottom: 1px solid #ccc;
+}
+.eliminar {
+  background: red;
+  color: white;
+  border: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0; /* 👈 evita que se mueva */
+}
